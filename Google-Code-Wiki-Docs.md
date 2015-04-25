@@ -1,12 +1,12 @@
 This is just a copy/paste of the github wiki for now, combined into one page. Yeah, sorry for the horrific length. All of this content is attributed to: Sercan Arslan <arslanserc@gmail.com> 
 
 + [Introduction](#Introduction)
-+ [Extensions in tc-ext-tools](#Extensions in tc-ext-tools)
-+ [Source File Name](#Source File Name)
-+ [Auto Change Log in tc-ext-tools](#Auto Change Log in tc-ext-tools)
-+ [Setting application icons in tc-ext-tools](#Setting application icons in tc-ext-tools)
-+ [Patches in tc-ext-tools](#Patches in tc-ext-tools)
-+ [VCS Support in tc-ext-tools](#VCS Support in tc-ext-tools)
++ [Extensions in tc-ext-tools](#Extensions-in-tc-ext-tools)
++ [Source File Name](#Source-File-Name)
++ [Auto Change Log in tc-ext-tools](#Auto-Change-Log-in-tc-ext-tools)
++ [Setting application icons in tc-ext-tools](#Setting-application-icons-in-tc-ext-tools)
++ [Patches in tc-ext-tools](#Patches-in-tc-ext-tools)
++ [VCS Support in tc-ext-tools](#VCS-Support-in-tc-ext-tools)
 
 
 # Introduction #
