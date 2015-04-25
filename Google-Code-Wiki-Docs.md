@@ -1,4 +1,4 @@
-This is just a copy/paste of the github wiki for now, combined into one page. All of this content is attributed to: Sercan Arslan <arslanserc@gmail.com> 
+This is just a copy/paste of the github wiki for now, combined into one page. Yeah, sorry for the horrific length. All of this content is attributed to: Sercan Arslan <arslanserc@gmail.com> 
 
 # Introduction #
 tc-ext-tools is a package build system developed for Tiny Core Linux. The main aim of the project is to create a high level, easy and fast package maintenance system for Tiny Core Linux. 
@@ -234,3 +234,56 @@ If the desktop file name is not same as the extension and/or it is not located i
 Any patch placed under `src/patches` directory will be applied by patchit.
 
 If you need patches to be applied in an order then put a file called **series** in the patches directory and add the patch files in the order you want them to be applied. 
+
+---
+# VCS Support in tc-ext-tools #
+
+Version Control Systems (VCS) supported by tc-ext-tools
+
+##svn##
+
+Set SOURCE in package common
+
+    SOURCE="svn::REPOSITORY_URL"
+
+Example:
+
+    SOURCE="svn::http://tc-ext-tools.googlecode.com/svn/trunk/"
+
+The download tool will check out the head revision however if you wish an older revision set SVN_FLAGS
+
+    SVN_FLAGS="-r<REV>"
+
+##git##
+
+Set SOURCE in package common
+
+    SOURCE="git::REPOSITORY_URL"
+
+Example:
+
+    SOURCE="git::https://github.com/chazzam/tc-ext-tools.git"
+
+The download tool will check out the master branch however if you wish another branch set GIT_FLAGS
+
+    GIT_FLAGS="-b<BRANCH>"
+
+##hg (mercurial)##
+
+Set SOURCE in package common
+
+    SOURCE="hg::REPOSITORY_URL"
+
+The download tool will check out the head revision however if you wish an older revision set HG_FLAGS
+
+    HG_FLAGS="-r<REV>"
+
+##bzr (bazaar)##
+
+Set SOURCE in package common
+
+    SOURCE="bzr::REPOSITORY_URL"
+
+The download tool will check out the head revision however if you wish an older revision set BZR_FLAGS
+
+    BZR_FLAGS="-r<REV>"
