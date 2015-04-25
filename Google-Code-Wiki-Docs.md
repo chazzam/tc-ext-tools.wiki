@@ -1,5 +1,14 @@
 This is just a copy/paste of the github wiki for now, combined into one page. Yeah, sorry for the horrific length. All of this content is attributed to: Sercan Arslan <arslanserc@gmail.com> 
 
++ [Introduction]()
++ [Extensions in tc-ext-tools]()
++ [Source File Name]()
++ [Auto Change Log in tc-ext-tools]()
++ [Setting application icons in tc-ext-tools]()
++ [Patches in tc-ext-tools]()
++ [VCS Support in tc-ext-tools]()
+
+
 # Introduction #
 tc-ext-tools is a package build system developed for Tiny Core Linux. The main aim of the project is to create a high level, easy and fast package maintenance system for Tiny Core Linux. 
 ## Design Concepts ##
